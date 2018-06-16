@@ -4,7 +4,7 @@ The most successful Space Center controls are the Voyager controls written in Hy
 
 The focus of the space center is the storytelling. The controls are a tool for telling such stories, not a video game.
 
-The code itself should be simple even if that sometimes mean some tedious work. Tedious work is ok, as long as it is simple. For example in C you sometimes need to define two functions for different types. This is occasionally tedious but perverse the simplicity of avoiding type generics. Our platform should be like "minecraft" not "call of duty".
+The code itself should be simple even if that sometimes mean some tedious work. Tedious work is ok, as long as it is simple. For example in C you sometimes need to define two of the same functions for different types. This is occasionally tedious but perverse the simplicity of avoiding type generics. Our platform should be like "minecraft" not "call of duty".
 
 ## Robust
 
